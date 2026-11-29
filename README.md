@@ -1,5 +1,3 @@
-# ДЗ 7. gRPC и асинхронность
-
 Учебный сервис каталога товаров. GetProduct — unary, ListProducts — server streaming.
 
 ## Запуск
